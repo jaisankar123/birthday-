@@ -1,0 +1,9 @@
+AUDIO TRACKS INCLUDED IN THIS PROJECT
+
+1) birthday-song.mp3
+   Plays when the cake-cutting celebration starts.
+
+2) soft-piano.mp3
+   Plays when a birthday letter is opened.
+
+Both MP3 files are already included in this folder. No renaming or extra setup is needed.
